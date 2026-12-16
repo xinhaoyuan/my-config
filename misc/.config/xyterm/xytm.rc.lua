@@ -48,12 +48,17 @@ mux.config.status.bg = "11"
 mux.config.status.current_fg = "15"
 mux.config.status.current_bg = "4"
 mux.config.status.titlebar_bg = "14"
+
+-- Edge characters, candidates:        
 -- A half block before it: that cell half yellow, half cyan.
 -- mux.config.status.titlebar_edge = ""
 mux.config.status.titlebar_edge = "▐"
 -- Tags unpadded, a half block where a label's background meets another.
-mux.config.status.tag_edges = true
--- mux.config.status.tag_edges = ""  --        
+-- mux.config.status.tag_edges = true
+mux.config.status.tag_edges = "" 
+-- mux.config.status.tag_edges = ""
+-- mux.config.status.tag_edges = ""
+-- mux.config.status.tag_edges = ""
 -- The template, the tags right after the profile with edges (their edge
 -- cell the gap), a space between without.
 mux.config.status.template = "{session}.{profile}"

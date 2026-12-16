@@ -30,12 +30,13 @@ DEP_ARRAY=(
     evtest
     xinput
     xdotool
-    network-manager-gnome
+    network-manager
+    network-manager-applet
     blueman
     lxappearance
     qt5ct
     qt5-gtk-platformtheme
-    qt5-style-plugins
+    # qt5-style-plugins
     x11-utils
     xclip
     brightnessctl

@@ -23,6 +23,6 @@ Depends: $DEPS
 Description: Dependency metapackage of $NAME.
 EOF
     dpkg-deb -b $TEMP_DIR/$NAME
-    sudo dpkg -i $TEMP_DIR/$NAME.deb || sudo apt-get --fix-broken install
+    sudo apt-get --fix-broken install $TEMP_DIR/$NAME.deb
     rm -rf $TEMP_DIR
 }
