@@ -1,3 +1,4 @@
+;;; -*- lexical-binding: t -*-
 ;; use utf-8
 (set-locale-environment "zh_CN.UTF-8")
 (setq display-time-format "%Y%m%d-%w:%H%M")
@@ -45,7 +46,7 @@
 	       (set-scroll-bar-mode nil)
 	       (tool-bar-mode -1)
 	       ;; (menu-bar-mode -1)
-	       (let ((try-font
+	       (letrec ((try-font
 		      (lambda (cur)
 			(if (eq cur nil)
 			    (error "Cannot find suitable CJK font")
@@ -89,7 +90,7 @@
                    ;; for xterm-query
                    (load "term/xterm")
                    ;; (message "Querying the background color")
-                   (let ((my-xterm-maybe-set-dark-background-mode
+                   (let* ((my-xterm-maybe-set-dark-background-mode
                           (lambda (redc greenc bluec)
                             ;; (message "background rgb %d %d %d" redc greenc bluec)
                             ;; Use the heuristic in `frame-set-background-mode' to decide if a
